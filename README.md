@@ -1,5 +1,7 @@
-v3.62VersionName 更新為3.62
-開啟小紅書、Bilibili 及 Bilibili Toy 版時，改為呼叫系統外部瀏覽器開啟
+3.63優化處理邏輯，避免在載入地圖時出現破圖
+禁止在載入地圖時放大或縮小（停用滾輪、雙指縮放、快捷鍵縮放與載入背景縮放動畫)
+
+v3.62開啟小紅書、Bilibili 及 Bilibili Toy 版時，改為呼叫系統外部瀏覽器開啟
 處理器型號直接顯示為 Snapdragon xxx或Media Tek Dimensity xxx 具體型號
 允許使用 Android 系統全局返回與預測性返回手勢
 
